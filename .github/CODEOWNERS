@@ -1,0 +1,14 @@
+/.github/ @rrwebdesign
+/scripts/ @rrwebdesign
+/AGENTS.md @rrwebdesign
+/CLAUDE.md @rrwebdesign
+/REVIEW.md @rrwebdesign
+**/package*.json @rrwebdesign
+**/tests/ @rrwebdesign
+**/*Tests/ @rrwebdesign
+**/*.test.* @rrwebdesign
+**/*.spec.* @rrwebdesign
+**/build.gradle.kts @rrwebdesign
+**/tsconfig*.json @rrwebdesign
+**/eslint.config.* @rrwebdesign
+**/vitest.config.* @rrwebdesign
